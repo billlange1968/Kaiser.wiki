@@ -9,6 +9,33 @@
 * Game is played with joysticks rather than text entry.
 * To see whole play screen, in Altirra select: View --> Overscan Mode --> Extended 
 
+## Disk Files
+
+* DOS.SYS 037
+* SEITE6.DTA 002
+* DIM.LST 004
+* FIN.SET 009
+* STM 003
+* KRIEG.FNT 009
+* PPPLST 006
+* INTPRG 008
+* WAG 022
+* FIN3 055
+* AUTORUN.SYS 005
+* NAME 001
+* S.B 001
+* KAISER.PIC 026
+* STARTING 028
+* KOENIG.BAS 201
+* KRIEG.BAS 180
+* KRONE 073
+* KING 002
+* HILFE.LST 001
+* DISK.CAT 001
+* jibberish 514
+* SAVE.LST 003
+
+
 ## Screens
 
 ![image](https://github.com/user-attachments/assets/6ceb65b0-6219-47c8-8f44-c3e75f3d31db)
