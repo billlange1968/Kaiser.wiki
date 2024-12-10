@@ -11,7 +11,7 @@
 ![image](https://github.com/user-attachments/assets/6ceb65b0-6219-47c8-8f44-c3e75f3d31db)
 
 
-![image](https://github.com/user-attachments/assets/fe1168f3-2d65-432a-855c-66aa42ca3b78)
+![image](https://github.com/user-attachments/assets/aa0b549b-d167-4db3-ae6a-b8858923b642)
 
 neues spiel - new game
 
