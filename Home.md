@@ -26,7 +26,7 @@ FRAU - Woman
 
 18% ihrer kornreserven sind verfault - 18% of their grain reserves have rotted
 
-Tolles Wetter Rekordernte - Great weather record harvest
+Tolles Wetter Rekordernte - Great weather record harvest</br>
 Regen Schlechte Ernte - Rain Bad harvest
 
 Kornreserve 45100 maß - Grain reserve 45100 measured
