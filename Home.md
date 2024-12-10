@@ -17,7 +17,7 @@ neues spiel - new game
 
 J / N - Y / N
 
-![image](https://github.com/user-attachments/assets/6b4d67aa-6e3e-4bf8-9cc5-34ed5e3e8663)
+![image](https://github.com/user-attachments/assets/f5fdd9d9-a305-428f-8583-c4270f238fec)
 
 ![image](https://github.com/user-attachments/assets/96520580-f21d-4393-9467-21e10fdc446e)
 
