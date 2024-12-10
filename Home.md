@@ -117,7 +117,7 @@ Ihre Armee erhielt Sold in Hohe von 60 (silver) coin - Your soldiers received pa
 
 Knopf Drucken! - Print button! (push button)
 
-![image](https://github.com/user-attachments/assets/7c095118-c87e-44f5-8e54-0e598d8c9803)
+![image](https://github.com/user-attachments/assets/335344db-fd1f-4845-a61f-7625e2177073)
 
 Herr Bill Von Preussen - Mr. Bill Von Prussia
 
