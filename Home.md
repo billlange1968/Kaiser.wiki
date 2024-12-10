@@ -2,7 +2,7 @@ Welcome to the Kaiser wiki!
 
 **Game is played with joysticks rather than text entry.**
 
-**In Altirra: View --> Overscan Mode --> Extended **
+**In Altirra: View --> Overscan Mode --> Extended**
 
 ![image](https://github.com/user-attachments/assets/fe1168f3-2d65-432a-855c-66aa42ca3b78)
 
