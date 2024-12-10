@@ -7,7 +7,7 @@
 * Some PMG
 * Some sound and music
 * Game is played with joysticks rather than text entry.
-* In Altirra: View --> Overscan Mode --> Extended
+* To see whole play screen, in Altirra select: View --> Overscan Mode --> Extended 
 
 ## Screens
 
