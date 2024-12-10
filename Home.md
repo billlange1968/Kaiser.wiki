@@ -1,6 +1,7 @@
 Welcome to the Kaiser wiki!
 
 **Game is played with joysticks rather than text entry.**
+**In Altirra: View --> Overscan Mode --> Extended **
 
 ![image](https://github.com/user-attachments/assets/fe1168f3-2d65-432a-855c-66aa42ca3b78)
 
@@ -86,6 +87,7 @@ fur das Benotigte - for what is needed
 oder fur eine zahl von 3649 bis 14596 - or for a number from 3649 to 14596
 
 
+![image](https://github.com/user-attachments/assets/2ff16b0c-1ed4-4dbe-bf80-24e3d3e92e0d)
 
 
 
