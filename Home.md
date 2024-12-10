@@ -2,6 +2,7 @@
 
 ## Notes
 
+* https://www.atarimania.com/game-atari-400-800-xl-xe-kaiser_2729.html
 * Extensive redefine characters
 * Some PMG
 * Some sound and music
