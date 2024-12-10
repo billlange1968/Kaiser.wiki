@@ -1,6 +1,12 @@
 Welcome to the Kaiser wiki!
 
 
+![image](https://github.com/user-attachments/assets/fe1168f3-2d65-432a-855c-66aa42ca3b78)
+
+neues spiel - new game
+
+J / N - Y / N
+
 
 ![image](https://github.com/user-attachments/assets/9772d982-a514-4827-b7cd-ece59651e7e9)
 
@@ -9,3 +15,26 @@ FRAU - Woman
 18% ihrer kornreserven sind verfault - 18% of their grain reserves have rotted
 
 Tolles Wetter Rekordernte - Great weather record harvest
+
+Kornreserve 45100 maß - Grain reserve 45100 measured
+
+Notiges Korn 11550 maß - Necessary grain 11550 measured
+
+Kornpreis 32 - Grain price 32 (silver) coins
+
+Landpreis 23 - Land price 23 (silver) coins
+
+Landbesitz 10000 Hektar - Land holdings 10000 hectares
+
+Vermögen 15000 - Assets 15000 (silver) coins
+
+Wahlen sie - Choose
+
+Korn kaufen - Buy grain
+Korn verkaufen - Sell ​​grain
+Land kaufen - Buy land
+Land verkaufen oder - Sell ​​land or
+
+
+
+
