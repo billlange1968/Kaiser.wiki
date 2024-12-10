@@ -156,6 +156,45 @@ Joystick Bewegen oder Knopf drucken - Move joystick or press button
 
 ![image](https://github.com/user-attachments/assets/12acba22-4337-4408-bc95-3773ce2827cd)
 
+Herr Bill Von Preussen - Mr. Bill Von Prussia
+
+Staatseinkaufe - Government purchases
+
+Sie haben 15340 taler - You have 15340 (silver) coin
+
+Marktplatz - Marketplace
+
+Kornmuhle - Grain mill
+
+Palast (teil) - Palace (part)
+
+Kathedrale (Teil) - Cathedral (part)
+
+Militar - Military
+
+Spielstand - Score
+
+
+Karte malen - Paint a map
+
+Ende des Zuges - End of the train
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
