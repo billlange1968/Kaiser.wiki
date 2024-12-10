@@ -3,6 +3,8 @@
 ## Notes
 
 * Extensive redefine characters
+* Some PMG
+* Some sound and music
 * Game is played with joysticks rather than text entry.
 * In Altirra: View --> Overscan Mode --> Extended
 
