@@ -63,3 +63,7 @@ Wieviel Korn wollen Sie kaufen - How much grain do you want to buy?
 
 How much grain to sell?
 
+**Land kaufen - Buy land**
+
+Wieviel Hektar Land wollen Sie - How many hectares of land do you want
+
