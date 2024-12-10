@@ -102,13 +102,63 @@ Ihre Armee erhielt Sold in Hohe von 60 (silver) coin - Your soldiers received pa
 
 Knopf Drucken! - Print button! (push button)
 
+![image](https://github.com/user-attachments/assets/7c095118-c87e-44f5-8e54-0e598d8c9803)
+
+Herr Bill Von Preussen
+
+Staatseinnahmen 402 taler
+
+zoll 25%
+173 taler
+
+Mehrwertsteuer 10%
+140 Taler
+
+Einkommensteuer 5%
+42 Taler
+
+Justiz Bescheiden
+47 Taler
+
+Wahlen Sie
+
+Zoll andern
+Mehrwertsteuer andern
+
+Einkommensteuer andern
+
+Justiz andern oder
+
+Knopf Drucken
 
 
 
+Mr. Bill Von Prussia
 
+State revenue 402 thalers
 
+customs 25%
+173 talers
 
+VAT 10%
+140 thalers
 
+Income tax 5%
+42 thalers
+
+Justice Modest
+47 thalers
+
+Choose
+
+Customs different
+Change VAT
+
+Change income tax
+
+Justice other or
+
+Print button
 
 
 
