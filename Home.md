@@ -1,8 +1,12 @@
-Welcome to the Kaiser wiki!
+# Welcome to the Kaiser wiki!
 
-**Game is played with joysticks rather than text entry.**
+## Notes
 
-**In Altirra: View --> Overscan Mode --> Extended**
+* Extensive redefine characters
+* Game is played with joysticks rather than text entry.
+* In Altirra: View --> Overscan Mode --> Extended
+
+## Screens
 
 ![image](https://github.com/user-attachments/assets/fe1168f3-2d65-432a-855c-66aa42ca3b78)
 
@@ -149,6 +153,8 @@ Joystick Bewegen oder Knopf drucken - Move joystick or press button
 
 
 
+
+![image](https://github.com/user-attachments/assets/12acba22-4337-4408-bc95-3773ce2827cd)
 
 
 
