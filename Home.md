@@ -53,7 +53,7 @@ Korn verkaufen - Sell ​​grain
 
 Land kaufen - Buy land
 
-Land verkaufen oder - Sell ​​land or
+Land verkaufen oder - Sell ​​land 
 
 **Korn kaufen - Buy grain**
 
@@ -67,3 +67,6 @@ How much grain to sell?
 
 Wieviel Hektar Land wollen Sie - How many hectares of land do you want
 
+**Land verkaufen oder - Sell ​​land**
+
+Wieviel Hektar Land verkaufen - How many hectares of land to sell
