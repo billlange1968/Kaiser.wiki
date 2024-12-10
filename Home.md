@@ -26,8 +26,8 @@
 * S.B 001
 * KAISER.PIC 026
 * STARTING 028
-* KOENIG.BAS 201
-* KRIEG.BAS 180
+* [KOENIG.BAS](https://github.com/billlange1968/Kaiser/wiki/KOENIG.BAS) 201
+* [KRIEG.BAS](https://github.com/billlange1968/Kaiser/wiki/KRIEG.BAS) 180
 * KRONE 073
 * KING 002
 * HILFE.LST 001
