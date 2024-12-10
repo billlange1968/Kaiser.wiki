@@ -9,7 +9,9 @@ J / N - Y / N
 
 ![image](https://github.com/user-attachments/assets/6b4d67aa-6e3e-4bf8-9cc5-34ed5e3e8663)
 
+![image](https://github.com/user-attachments/assets/96520580-f21d-4393-9467-21e10fdc446e)
 
+Wie viele Spieler - How many players
 
 ![image](https://github.com/user-attachments/assets/9772d982-a514-4827-b7cd-ece59651e7e9)
 
