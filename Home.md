@@ -90,6 +90,29 @@ oder fur eine zahl von 3649 bis 14596 - or for a number from 3649 to 14596
 
 ![image](https://github.com/user-attachments/assets/2ff16b0c-1ed4-4dbe-bf80-24e3d3e92e0d)
 
+Herr Bill Von Preussen - Mr. Bill Von Prussia
+
+114 Einwohner wurden heuer geboren - 114 residents were born this year
+
+34 Einwanderer starben heuer - 34 immigrants died this year
+
+23 Einwanderer kamen heuer - 23 immigrants came this year
+
+Ihre Armee erhielt Sold in Hohe von 60 (silver) coin - Your soldiers received pay of 60 (silver) coins
+
+Knopf Drucken! - Print button! (push button)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
