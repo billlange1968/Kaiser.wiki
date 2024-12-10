@@ -33,16 +33,10 @@ Wie viele Steuerknuppel - How many joysticks
 
 ![image](https://github.com/user-attachments/assets/7842342c-00ce-4d0e-b3b9-5314aa72903f)
 
-4
-
-![image](https://github.com/user-attachments/assets/6249ff78-db3c-41ee-940f-66d6a2502346)
-
-
-
-![image](https://github.com/user-attachments/assets/e536d0b9-dbf1-4850-812d-ee501ec908ec)
-
 Namensvergabe - Naming
+
 Name von Spieler Nr.1 - Name of player no.1
+
 Ist Bill Von Preussen mannlich (M) oder weiblich (W) - Is Bill Von Preussen male (M) or female (F)
 
 ![image](https://github.com/user-attachments/assets/bed36855-1591-46f4-a306-0be42c25b2cb)
