@@ -141,7 +141,11 @@ Knopf Drucken -  Print button! (push button)
 
 ![image](https://github.com/user-attachments/assets/16f429d0-6c8b-4bfe-8441-df4b927bf5df)
 
+Wir Schreiben das Jahr 1700 - The year is 1700
 
+Herr Bill Von Preussen - Mr. Bill Von Prussia 
+
+Joystick Bewegen oder Knopf drucken - Move joystick or press button
 
 
 
