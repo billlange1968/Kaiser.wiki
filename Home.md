@@ -17,17 +17,19 @@ neues spiel - new game
 
 J / N - Y / N
 
-
-
 1
+
 ![image](https://github.com/user-attachments/assets/f5fdd9d9-a305-428f-8583-c4270f238fec)
 
 2
+
 ![image](https://github.com/user-attachments/assets/22138e40-640e-4556-b907-6a9c78b19a39)
+
 3
+
 ![image](https://github.com/user-attachments/assets/7842342c-00ce-4d0e-b3b9-5314aa72903f)
 
-
+4
 
 ![image](https://github.com/user-attachments/assets/6249ff78-db3c-41ee-940f-66d6a2502346)
 
