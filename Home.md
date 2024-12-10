@@ -87,12 +87,9 @@ Wieviel Hektar Land verkaufen - How many hectares of land to sell
 
 ![image](https://github.com/user-attachments/assets/c24b7836-3ef9-4425-a735-8ba1ed2bd46f)
 
-Ihrer Kornreserven sind verfault - Their grain reserves have rotted
+49% Ihrer Kornreserven sind verfault - 49% of your grain reserves have rotted
 
 Dürre Hungersnot droht - Drought and famine threatens
-
-
-![image](https://github.com/user-attachments/assets/b0296bd6-bad6-44dd-b7fe-06f9ecff621d)
 
 Sie müssen zwischen 20% und 80% ihrer Reserven an Ihr Volk ausgeben - You must give out between 20% and 80% of your reserves to your people
 
