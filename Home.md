@@ -70,3 +70,24 @@ Wieviel Hektar Land wollen Sie - How many hectares of land do you want
 **Land verkaufen oder - Sell ​​land**
 
 Wieviel Hektar Land verkaufen - How many hectares of land to sell
+
+![image](https://github.com/user-attachments/assets/b0296bd6-bad6-44dd-b7fe-06f9ecff621d)
+
+Sie müssen zwischen 20% und 80% ihrer Reserven an Ihr Volk ausgeben - You must give out between 20% and 80% of your reserves to your people
+
+Wahlen Sie - Choose 
+
+fur das Maximum - for the maximum
+
+fur das minimum - for the minimum
+
+fur das Benotigte - for what is needed
+
+oder fur eine zahl von 3649 bis 14596 - or for a number from 3649 to 14596
+
+
+
+
+
+
+
