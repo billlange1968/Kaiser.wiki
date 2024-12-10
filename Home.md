@@ -24,6 +24,8 @@ Ist Bill Von Preussen mannlich (M) oder weiblich (W) - Is Bill Von Preussen male
 
 FRAU - Woman
 
+Herr - Mister
+
 18% ihrer kornreserven sind verfault - 18% of their grain reserves have rotted
 
 Tolles Wetter Rekordernte - Great weather record harvest
