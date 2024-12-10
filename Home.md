@@ -26,7 +26,7 @@
 * NAME 001
 * S.B 001
 * KAISER.PIC 026
-* STARTING 028
+* STARTING 028 - BASIC Code
 * [KOENIG.BAS](https://github.com/billlange1968/Kaiser/wiki/KOENIG.BAS) 201 - BASIC Code
 * [KRIEG.BAS](https://github.com/billlange1968/Kaiser/wiki/KRIEG.BAS) 180 - BASIC Code
 * KRONE 073 - BASIC Code
