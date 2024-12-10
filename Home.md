@@ -103,8 +103,7 @@ fur das Benotigte - for what is needed
 
 oder fur eine zahl von 3649 bis 14596 - or for a number from 3649 to 14596
 
-
-![image](https://github.com/user-attachments/assets/2ff16b0c-1ed4-4dbe-bf80-24e3d3e92e0d)
+![image](https://github.com/user-attachments/assets/1742386d-ffff-4ddd-94dc-e75d408521b8)
 
 Herr Bill Von Preussen - Mr. Bill Von Prussia
 
