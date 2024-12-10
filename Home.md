@@ -52,6 +52,21 @@ J / N - Y / N
 
 ![image](https://github.com/user-attachments/assets/22138e40-640e-4556-b907-6a9c78b19a39)
 
+<table>
+  <tr>
+    <th>German</th>
+    <th>English (US)</th>
+  </tr>
+  <tr>
+    <td>Wie viele Spieler</td>
+    <td>How many players</td>
+  </tr>
+  <tr>
+    <td>Wie viele Steuerknuppel</td>
+    <td>How many joysticks</td>
+  </tr>
+</table>
+
 Wie viele Spieler - How many players
 
 Wie viele Steuerknuppel - How many joysticks
