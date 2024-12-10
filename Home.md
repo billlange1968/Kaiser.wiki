@@ -45,10 +45,15 @@ Vermögen 15000 - Assets 15000 (silver) coins
 Wahlen sie - Choose
 
 Korn kaufen - Buy grain
+
 Korn verkaufen - Sell ​​grain
+
 Land kaufen - Buy land
+
 Land verkaufen oder - Sell ​​land or
 
+**Korn kaufen - Buy grain**
 
+Wieviel Korn wollen Sie kaufen - How much grain do you want to buy?
 
 
