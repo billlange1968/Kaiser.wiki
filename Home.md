@@ -44,9 +44,20 @@
 
 ![image](https://github.com/user-attachments/assets/aa0b549b-d167-4db3-ae6a-b8858923b642)
 
-neues spiel - new game
-
-J / N - Y / N
+<table>
+  <tr>
+    <th>German</th>
+    <th>English (US)</th>
+  </tr>
+  <tr>
+    <td>neues spiel</td>
+    <td>new game</td>
+  </tr>
+  <tr>
+    <td>J / N</td>
+    <td>Y / N</td>
+  </tr>
+</table>
 
 ![image](https://github.com/user-attachments/assets/f5fdd9d9-a305-428f-8583-c4270f238fec)
 
