@@ -55,7 +55,9 @@ Korn verkaufen - Sell ​​grain
 
 Land kaufen - Buy land
 
-Land verkaufen oder - Sell ​​land 
+Land verkaufen oder - Sell ​​land or
+
+Knopf Drucken! - Print button! (push button)
 
 **Korn kaufen - Buy grain**
 
@@ -104,61 +106,45 @@ Knopf Drucken! - Print button! (push button)
 
 ![image](https://github.com/user-attachments/assets/7c095118-c87e-44f5-8e54-0e598d8c9803)
 
-Herr Bill Von Preussen
+Herr Bill Von Preussen - Mr. Bill Von Prussia
 
-Staatseinnahmen 402 taler
+Staatseinnahmen 402 taler - State revenue 402 (silver) coin
 
-zoll 25%
-173 taler
+zoll 25% - customs 25%
 
-Mehrwertsteuer 10%
-140 Taler
+173 taler - (silver) coin
 
-Einkommensteuer 5%
-42 Taler
+Mehrwertsteuer 10% - VAT 10%
 
-Justiz Bescheiden
-47 Taler
+140 Taler - (silver) coin
 
-Wahlen Sie
+Einkommensteuer 5% - Income tax 5%
 
-Zoll andern
-Mehrwertsteuer andern
+42 Taler - (silver) coin
 
-Einkommensteuer andern
+Justiz Bescheiden - Justice Modest
 
-Justiz andern oder
+47 Taler - (silver) coin
 
-Knopf Drucken
+Wahlen Sie - Choose
+
+Zoll andern - Change Customs
+
+Mehrwertsteuer andern - Change VAT
+
+Einkommensteuer andern - Change income tax
+
+Justiz andern oder - Justice other or
+
+Knopf Drucken -  Print button! (push button)
 
 
 
-Mr. Bill Von Prussia
 
-State revenue 402 thalers
 
-customs 25%
-173 talers
 
-VAT 10%
-140 thalers
 
-Income tax 5%
-42 thalers
 
-Justice Modest
-47 thalers
-
-Choose
-
-Customs different
-Change VAT
-
-Change income tax
-
-Justice other or
-
-Print button
 
 
 
