@@ -67,17 +67,26 @@ J / N - Y / N
   </tr>
 </table>
 
-Wie viele Spieler - How many players
-
-Wie viele Steuerknuppel - How many joysticks
-
 ![image](https://github.com/user-attachments/assets/7842342c-00ce-4d0e-b3b9-5314aa72903f)
 
-Namensvergabe - Naming
-
-Name von Spieler Nr.1 - Name of player no.1
-
-Ist Bill Von Preussen mannlich (M) oder weiblich (W) - Is Bill Von Preussen male (M) or female (F)
+<table>
+  <tr>
+    <th>German</th>
+    <th>English (US)</th>
+  </tr>
+  <tr>
+    <td>Namensvergabe</td>
+    <td>Naming</td>
+  </tr>
+  <tr>
+    <td>Name von Spieler Nr.1</td>
+    <td>Name of player no.1</td>
+  </tr>
+  <tr>
+    <td>Ist Bill Von Preussen mannlich (M) oder weiblich (W)</td>
+    <td>Is Bill Von Preussen male (M) or female (F)</td>
+  </tr>
+</table>
 
 ![image](https://github.com/user-attachments/assets/bed36855-1591-46f4-a306-0be42c25b2cb)
 
