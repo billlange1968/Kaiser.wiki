@@ -19,7 +19,7 @@ J / N - Y / N
 
 ![image](https://github.com/user-attachments/assets/f5fdd9d9-a305-428f-8583-c4270f238fec)
 
-![image](https://github.com/user-attachments/assets/0bb4e07d-15af-497b-aa2f-531096c0764d)
+![image](https://github.com/user-attachments/assets/6249ff78-db3c-41ee-940f-66d6a2502346)
 
 Wie viele Spieler - How many players
 Wie viele Steuerknuppel - How many joysticks
