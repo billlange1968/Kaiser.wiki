@@ -6,6 +6,7 @@
 * Extensive redefine characters
 * Some PMG
 * Some sound and music
+* Some assembly language subroutines
 * Game is played with joysticks rather than text entry.
 * To see whole play screen, in Altirra select: View --> Overscan Mode --> Extended 
 
