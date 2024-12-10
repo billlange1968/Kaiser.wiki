@@ -24,7 +24,7 @@ J / N - Y / N
 Wie viele Spieler - How many players
 Wie viele Steuerknuppel - How many joysticks
 
-![image](https://github.com/user-attachments/assets/b5c59ddf-4b13-4a80-89ae-9dac0f903a23)
+![image](https://github.com/user-attachments/assets/e536d0b9-dbf1-4850-812d-ee501ec908ec)
 
 Namensvergabe - Naming
 Name von Spieler Nr.1 - Name of player no.1
