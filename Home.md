@@ -134,7 +134,7 @@ Mehrwertsteuer andern - Change VAT
 
 Einkommensteuer andern - Change income tax
 
-Justiz andern oder - Justice other or
+Justiz andern oder - Change Justice or
 
 Knopf Drucken -  Print button! (push button)
 
