@@ -15,7 +15,7 @@
 * DOS.SYS 037
 * SEITE6.DTA 002
 * DIM.LST 004
-* FIN.SET 009
+* [FIN.SET](https://github.com/billlange1968/Kaiser/wiki/FIN.SET) 009
 * STM 003
 * KRIEG.FNT 009
 * PPPLST 006
