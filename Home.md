@@ -59,4 +59,7 @@ Land verkaufen oder - Sell ​​land or
 
 Wieviel Korn wollen Sie kaufen - How much grain do you want to buy?
 
+**Korn verkaufen - Sell ​​grain**
+
+How much grain to sell?
 
