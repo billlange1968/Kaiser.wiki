@@ -46,6 +46,10 @@
 
 <table>
   <tr>
+    <td span=2>![image](https://github.com/user-attachments/assets/aa0b549b-d167-4db3-ae6a-b8858923b642)</td>
+
+  </tr>
+  <tr>
     <th>German</th>
     <th>English (US)</th>
   </tr>
