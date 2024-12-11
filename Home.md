@@ -50,8 +50,8 @@
 
   </tr>
   <tr>
-    <th>German</th>
-    <th>English (US)</th>
+    <td>German</td>
+    <td>English (US)</td>
   </tr>
   <tr>
     <td>neues spiel</td>
