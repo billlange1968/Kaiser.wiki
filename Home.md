@@ -78,9 +78,9 @@
   </tr>
 </table>
 
-<p>
+
 ![image](https://github.com/user-attachments/assets/7842342c-00ce-4d0e-b3b9-5314aa72903f)
-</p>
+
 
 <table>
   <tr>
