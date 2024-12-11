@@ -101,55 +101,96 @@
 
 ![image](https://github.com/user-attachments/assets/bed36855-1591-46f4-a306-0be42c25b2cb)
 
-FRAU - Woman
-
-Herr - Mister
-
-18% ihrer kornreserven sind verfault - 18% of their grain reserves have rotted
-
-Tolles Wetter Rekordernte - Great weather record harvest
-
-Regen Schlechte Ernte - Rain Bad harvest
-
-Kornreserve 45100 maß - Grain reserve 45100 measured
-
-Notiges Korn 11550 maß - Necessary grain 11550 measured
-
-Kornpreis 32 - Grain price 32 (silver) coins
-
-Landpreis 23 - Land price 23 (silver) coins
-
-Landbesitz 10000 Hektar - Land holdings 10000 hectares
-
-Vermögen 15000 - Assets 15000 (silver) coins
-
-Wahlen sie - Choose
-
-Korn kaufen - Buy grain
-
-Korn verkaufen - Sell ​​grain
-
-Land kaufen - Buy land
-
-Land verkaufen oder - Sell ​​land or
-
-Knopf Drucken! - Print button! (push button)
-
-**Korn kaufen - Buy grain**
-
-Wieviel Korn wollen Sie kaufen - How much grain do you want to buy?
-
-**Korn verkaufen - Sell ​​grain**
-
-How much grain to sell?
-
-**Land kaufen - Buy land**
-
-Wieviel Hektar Land wollen Sie - How many hectares of land do you want
-
-**Land verkaufen oder - Sell ​​land**
-
-Wieviel Hektar Land verkaufen - How many hectares of land to sell
+<table>
+  <tr>
+    <th>German</th>
+    <th>English (US)</th>
+  </tr>
+  <tr>
+    <td>FRAU</td>
+    <td>Woman</td>
+  </tr>
+  <tr>
+    <td>Herr</td>
+    <td>Mister</td>
+  </tr>
+  <tr>
+    <td>18% ihrer kornreserven sind verfault</td>
+    <td>18% of their grain reserves have rotted</td>
+  </tr>
+  <tr>
+    <td>Tolles Wetter Rekordernte</td>
+    <td>Great weather record harvest</td>
+  </tr>
+  <tr>
+    <td>Regen Schlechte Ernte</td>
+    <td>Rain Bad harvest</td>
+  </tr>
+  <tr>
+    <td>Kornreserve 45100 maß</td>
+    <td>Grain reserve 45100 measured</td>
+  </tr>
+  <tr>
+    <td>Notiges Korn 11550 maß</td>
+    <td>Necessary grain 11550 measured</td>
+  </tr>
+  <tr>
+    <td>Kornpreis 32 - Grain price 32 (silver) coins</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Landpreis 23</td>
+    <td>Land price 23 (silver) coins</td>
+  </tr>
+  <tr>
+    <td>Landbesitz 10000 Hektar</td>
+    <td>Land holdings 10000 hectares</td>
+  </tr>
+  <tr>
+    <td>Vermögen 15000 </td>
+    <td>Assets 15000 (silver) coins</td>
+  </tr>
+  <tr>
+    <td>Wahlen sie</td>
+    <td>Choose</td>
+  </tr>
+  <tr>
+    <td>Korn kaufen</td>
+    <td>Buy grain</td>
+  </tr>
+  <tr>
+    <td>Korn verkaufen</td>
+    <td>Sell ​​grain</td>
+  </tr>
+  <tr>
+    <td>Land kaufen</td>
+    <td>Buy land</td>
+  </tr>
+  <tr>
+    <td>Land verkaufen oder</td>
+    <td>Sell ​​land or</td>
+  </tr>
+  <tr>
+    <td>Knopf Drucken!</td>
+    <td>Print button! (push button)</td>
+  </tr>
+  <tr>
+    <td>Wieviel Korn wollen Sie kaufen</td>
+    <td>How much grain do you want to buy?</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>How much grain to sell?</td>
+  </tr>
+  <tr>
+    <td>Wieviel Hektar Land wollen Sie</td>
+    <td>How many hectares of land do you want</td>
+  </tr>
+  <tr>
+    <td>Wieviel Hektar Land verkaufen</td>
+    <td>How many hectares of land to sell</td>
+  </tr>
+</table>
 
 ![image](https://github.com/user-attachments/assets/c24b7836-3ef9-4425-a735-8ba1ed2bd46f)
 
