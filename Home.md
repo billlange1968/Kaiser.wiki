@@ -78,7 +78,9 @@
   </tr>
 </table>
 
+<p>
 ![image](https://github.com/user-attachments/assets/7842342c-00ce-4d0e-b3b9-5314aa72903f)
+</p>
 
 <table>
   <tr>
@@ -135,8 +137,8 @@
     <td>Necessary grain 11550 measured</td>
   </tr>
   <tr>
-    <td>Kornpreis 32 - Grain price 32 (silver) coins</td>
-    <td></td>
+    <td>Kornpreis 32</td>
+    <td>Grain price 32 (silver) coins</td>
   </tr>
   <tr>
     <td>Landpreis 23</td>
